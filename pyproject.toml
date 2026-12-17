@@ -44,3 +44,7 @@ Issues = "https://github.com/yeager/freeipa-manager/issues"
 
 [tool.setuptools.packages.find]
 include = ["freeipa_manager*"]
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/se.danielnylander.freeipa-manager.svg"]
+"share/applications" = ["data/se.danielnylander.freeipa-manager.desktop"]
