@@ -1,0 +1,12 @@
+{
+  "name": "freeipa-manager",
+  "version": "0.2.1",
+  "module": "freeipa_manager",
+  "python_path": ".",
+  "entry": "freeipa_manager.app:main",
+  "icon": "se.danielnylander.freeipa-manager",
+  "description": "GTK4/Adwaita GUI and CLI for managing FreeIPA servers",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi, python3-gssapi, python3-requests",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject, python3-gssapi, python3-requests",
+  "license": "GPL-3.0-only"
+}
